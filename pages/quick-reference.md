@@ -58,17 +58,3 @@ layout: quote
 </table>
 
 
----
-layout: quote
----
-
-# When to use comprehensions
-
-<v-clicks>
-
-- ✅ Simple transformations and filters
-- ✅ When the expression fits on one readable line
-- ❌ Complex logic with multiple conditions → use a regular loop
-- ❌ When readability suffers → clarity beats cleverness
-
-</v-clicks>

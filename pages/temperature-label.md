@@ -4,20 +4,15 @@ layout: quote
 
 # Exercise: Temperature Label
 
-Assigns a hot/cold label based on temperature using a ternary expression.
+Assign a hot/cold label based on temperature using a ternary expression.
+- hot if temp is at least 30
+- otherwise "cold"
 
 
----
-layout: quote
----
-
-# Temperature Label
+Starting code
 
 ```python
 temp = 35
-
-# Use a ternary expression to assign:
-# "hot" if temp >= 30, otherwise "cold"
 
 label = ""  # Replace with a ternary expression
 print(label)  # hot

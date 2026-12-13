@@ -17,7 +17,23 @@ Uses a dictionary to translate English words to Spanish.
 
 ---
 layout: quote
-zoom: 0.9
+---
+
+# Create the Dictionary
+
+Create a dictionary called `spanish` with **English words as keys** and **Spanish words as values**.
+
+| English (key) | Spanish (value) |
+| ------------- | --------------- |
+| hello         | hola            |
+| goodbye       | adiós           |
+| please        | por favor       |
+| thank you     | gracias         |
+| yes           | sí              |
+| no            | no              |
+
+---
+layout: quote
 ---
 
 # Starting code
@@ -44,22 +60,11 @@ print("=== English to Spanish ===\n")
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Solution
 
 ````md magic-move {lines:true}
-```python {*}
-spanish = {
-    "hello": "hola",
-    "goodbye": "adiós",
-    "please": "por favor",
-    "thank you": "gracias",
-    "yes": "sí",
-    "no": "no"
-}
-```
 
 ```python {10}
 spanish = {
@@ -131,6 +136,13 @@ else:
 ````
 
 
+<v-click>
+
+[MODIFY] Add more words to the dictionary. Make it loop so you can translate multiple words.
+
+</v-click>
+
+
 ---
 layout: quote
 ---
@@ -196,15 +208,3 @@ if word in spanish:
 
 ````
 
-
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[MODIFY] Add more words to the dictionary. Make it loop so you can translate multiple words.
-
-</v-click>

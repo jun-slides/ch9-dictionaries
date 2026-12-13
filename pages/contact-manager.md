@@ -55,7 +55,7 @@ Call `clear()` and re-print the menu at the top of each loop iteration to keep t
 
 ---
 layout: quote
-zoom: 0.62
+zoom: 0.56
 ---
 
 # Starting code
@@ -600,85 +600,3 @@ while True:
 ```
 ````
 
-
----
-layout: quote
----
-
-# How the delete option picks the right entry
-
-````md magic-move {lines:true}
-```python {*|4}
-contacts = ['Alice', 'Bob', 'Charlie']
-num = 2
-
-removed = contacts.pop(num - 1)
-print(removed)
-print(contacts)
-```
-
-```python {4}
-contacts = ['Alice', 'Bob', 'Charlie']
-num = 2
-
-removed = contacts.pop(2 - 1)
-print(removed)
-print(contacts)
-```
-
-```python {4|5}
-contacts = ['Alice', 'Bob', 'Charlie']
-num = 2
-
-removed = contacts.pop(1)
-print(removed)
-print(contacts)
-```
-
-```python {5|6}
-contacts = ['Alice', 'Bob', 'Charlie']
-num = 2
-
-removed = contacts.pop(1)
-print(removed)   # Bob
-print(contacts)
-```
-
-```python {6}
-contacts = ['Alice', 'Bob', 'Charlie']
-num = 2
-
-removed = contacts.pop(1)
-print(removed)   # Bob
-print(contacts)   # ['Alice', 'Charlie']
-```
-
-```python {*}
-contacts = ['Alice', 'Bob', 'Charlie']
-num = 2
-
-removed = contacts.pop(num - 1)
-print(removed)
-print(contacts)
-```
-
-````
-
-
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[TRY IT] Run option 3 first — you’ll see the 4 pre-loaded contacts in the table. Then add yourself and run option 3 again to confirm you’re in the list.
-
-</v-click>
-
-<v-click>
-
-[MODIFY] Add a search option that returns all contacts whose name partially matches — e.g. searching `"a"` returns Alice and Charlie.
-
-</v-click>

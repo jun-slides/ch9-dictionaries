@@ -10,7 +10,7 @@ Play the original higher lower game [here](https://www.higherorlowergame.com/), 
   <iframe
     v-if="$clicks >= 1"
     src="https://trinket.strivemath.org/embed/python3/b88fc455fb39?outputOnly=true&runOption=run&start=result"
-    class="w-full h-80 rounded-lg border border-gray-500/40 mt-6"
+    class="w-full h-100 rounded-lg border border-gray-500/40 mt-6"
   ></iframe>
 </div>
 
@@ -59,7 +59,7 @@ layout: quote
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.9
 ---
 
 # Starting code: main.py
@@ -95,7 +95,6 @@ game_should_continue = True
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Provided: art.py
@@ -125,7 +124,6 @@ vs = r"""
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Provided: game_data.py

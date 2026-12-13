@@ -6,25 +6,24 @@ layout: quote
 
 You've written this kind of thing before:
 
-```python {*|2|4}
+```python
 if score >= 50:
     result = "pass"
 else:
     result = "fail"
 ```
 
+<v-click>
 
----
-layout: quote
----
-
-# The ternary expression
+The ternary expression
 
 Python lets you collapse this into one line using a **ternary expression**:
 
 ```python
 result = "pass" if score >= 50 else "fail"
 ```
+
+</v-click>
 
 <v-click>
 
@@ -79,12 +78,6 @@ print(result)
 ````
 
 
----
-layout: quote
----
-
-# Predict
-
 <v-click>
 
 [PREDICT] What does `label = "even" if 7 % 2 == 0 else "odd"` produce?
@@ -127,13 +120,11 @@ results = ["pass" if s >= 50 else "fail" for s in scores]
 layout: quote
 ---
 
-# Your turn
+# Exercise
 
-<v-click>
 
-[TRY IT] Write a one-liner that sets `absolute` to the absolute value of a number `n` (without using `abs()`).
+Write a one-liner that sets `absolute` to the absolute value of a number `n` (without using `abs()`).
 
-</v-click>
 
 <v-click>
 
@@ -160,11 +151,10 @@ greeting = "Good morning" if hour < 12 else "Good afternoon"
 ```
 
 
----
-layout: quote
----
 
-# When not to use it
+<v-click>
+
+When not to use it
 
 **Avoid ternary when** it becomes hard to read at a glance:
 
@@ -172,6 +162,8 @@ layout: quote
 # Hard to read — just use if/else
 result = process_data(x) if x is not None and x > 0 and x < MAX else default_value(x)
 ```
+
+</v-click>
 
 <v-click>
 

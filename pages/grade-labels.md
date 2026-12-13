@@ -4,14 +4,10 @@ layout: quote
 
 # Exercise: Grade Labels
 
-Converts a list of scores to "pass" or "fail" using a ternary inside a comprehension.
+Convert a list of scores to "pass" or "fail" using a ternary inside a comprehension.
 
 
----
-layout: quote
----
-
-# Grade Labels
+Starting code
 
 ```python
 scores = [72, 45, 88, 30, 91, 50]

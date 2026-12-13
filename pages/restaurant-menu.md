@@ -19,22 +19,6 @@ Stores menu items and prices in a dictionary, displays the menu, and looks up pr
 layout: quote
 ---
 
-# Instructions
-
-<v-clicks>
-
-1. Create a dictionary with item names as keys and prices as values
-2. Loop through the dictionary and display the full menu
-3. Ask what the user wants to order
-4. Check if the item is in the dictionary: if yes show price, if no say sorry
-
-</v-clicks>
-
-
----
-layout: quote
----
-
 # Menu items
 
 <table>
@@ -42,18 +26,33 @@ layout: quote
     <tr><th>key</th><th>value</th></tr>
   </thead>
   <tbody>
-    <tr v-click><td><code>burger</code></td><td>8.99</td></tr>
-    <tr v-click><td><code>pizza</code></td><td>12.99</td></tr>
-    <tr v-click><td><code>salad</code></td><td>7.50</td></tr>
-    <tr v-click><td><code>fries</code></td><td>3.99</td></tr>
-    <tr v-click><td><code>soda</code></td><td>1.99</td></tr>
+    <tr ><td><code>burger</code></td><td>8.99</td></tr>
+    <tr ><td><code>pizza</code></td><td>12.99</td></tr>
+    <tr ><td><code>salad</code></td><td>7.50</td></tr>
+    <tr ><td><code>fries</code></td><td>3.99</td></tr>
+    <tr ><td><code>soda</code></td><td>1.99</td></tr>
   </tbody>
 </table>
 
 
+
+
+
 ---
 layout: quote
-zoom: 0.9
+---
+
+# Instructions
+
+1. Create a dictionary with item names as keys and prices as values
+2. Loop through the dictionary and display the full menu
+3. Ask what the user wants to order
+4. Check if the item is in the dictionary: if yes show price, if no say sorry
+
+
+
+---
+layout: quote
 ---
 
 # Starting code
@@ -82,7 +81,6 @@ print("=== Menu ===")
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Solution
@@ -174,60 +172,11 @@ else:
 ```
 ````
 
-
----
-layout: quote
----
-
-# How the price lookup works
-
-````md magic-move {lines:true}
-```python {*|4}
-menu = {"burger": 8.99, "pizza": 12.99}
-order = "pizza"
-
-print(f"That will be ${menu[order]:.2f}")
-```
-
-```python {4}
-menu = {"burger": 8.99, "pizza": 12.99}
-order = "pizza"
-
-print(f"That will be ${menu["pizza"]:.2f}")
-```
-
-```python {4}
-menu = {"burger": 8.99, "pizza": 12.99}
-order = "pizza"
-
-print(f"That will be ${12.99:.2f}")
-```
-
-```python {4}
-menu = {"burger": 8.99, "pizza": 12.99}
-order = "pizza"
-
-print(f"That will be $12.99")
-```
-
-```python {*}
-menu = {"burger": 8.99, "pizza": 12.99}
-order = "pizza"
-
-print(f"That will be ${menu[order]:.2f}")
-```
-
-````
-
-
----
-layout: quote
----
-
-# Your turn
-
 <v-click>
 
 [MODIFY] Add more items. Make it loop so the user can order multiple things.
 
 </v-click>
+
+
+

@@ -32,11 +32,6 @@ Build a contact book with 4 options:
 
 </v-clicks>
 
-<v-click>
-
-Use `while True` for the menu loop.
-
-</v-click>
 
 
 ---
@@ -65,7 +60,6 @@ print("=== Contact Book ===")
     # 3: loop and print all contacts
     # 4: print goodbye and break
 ```
-
 
 ---
 layout: quote
@@ -108,7 +102,7 @@ while True:
     choice = input("\nChoice: ")
 ```
 
-```python {16-21}
+```python {16-24}
 contacts = [
     {"name": "Alice", "phone": "555-1234", "email": "alice@email.com"},
     {"name": "Bob",   "phone": "555-7890", "email": "bob@email.com"},
@@ -125,14 +119,17 @@ while True:
     choice = input("\nChoice: ")
 
     if choice == "1":
-        name = input("Name: ")
-        phone = input("Phone: ")
-        email = input("Email: ")
-        contacts.append({"name": name, "phone": phone, "email": email})
-        print(f"Added {name}!")
+        # add a contact
+    elif choice == "2":
+        # search contact
+    elif choice == "3":
+        # list contact
+    elif choice == "4":
+        print("Bye bye")
+        break
 ```
 
-```python {*}
+```python {17-21}
 contacts = [
     {"name": "Alice", "phone": "555-1234", "email": "alice@email.com"},
     {"name": "Bob",   "phone": "555-7890", "email": "bob@email.com"},
@@ -154,13 +151,20 @@ while True:
         email = input("Email: ")
         contacts.append({"name": name, "phone": phone, "email": email})
         print(f"Added {name}!")
+    elif choice == "2":
+        # search contact
+    elif choice == "3":
+        # list contact
+    elif choice == "4":
+        print("Bye bye")
+        break
 ```
 ````
 
 
 ---
 layout: quote
-zoom: 0.7
+zoom: 0.8
 ---
 
 # Solution (2/2): look up, list and quit
@@ -168,84 +172,78 @@ zoom: 0.7
 ````md magic-move {lines:true}
 ```python {*}
 while True:
-    # menu, choice and option 1 (add) as on the previous slide
-```
+    # menu and choice as on the previous slide
 
-```python {4-14}
-while True:
-    # menu, choice and option 1 (add) as on the previous slide
-
+    if choice == "1":
+        # add a contact (done)
     elif choice == "2":
-        name = input("Name to look up: ").lower()
-        found = False
-        for contact in contacts:
-            if contact["name"].lower() == name:
-                print(f"\nName: {contact['name']}")
-                print(f"Phone: {contact['phone']}")
-                print(f"Email: {contact['email']}")
-                found = True
-        if not found:
-            print("Contact not found.")
-```
-
-```python {16-22}
-while True:
-    # menu, choice and option 1 (add) as on the previous slide
-
-    elif choice == "2":
-        name = input("Name to look up: ").lower()
-        found = False
-        for contact in contacts:
-            if contact["name"].lower() == name:
-                print(f"\nName: {contact['name']}")
-                print(f"Phone: {contact['phone']}")
-                print(f"Email: {contact['email']}")
-                found = True
-        if not found:
-            print("Contact not found.")
-
+        # search contact
     elif choice == "3":
-        if len(contacts) == 0:
-            print("No contacts yet.")
-        else:
-            print("Name     |  Phone       | Email")
-            for item in contacts:
-                print(f"{item['name']:<8} | {item['phone']:<12} | {item['email']}")
-```
-
-```python {24-26}
-while True:
-    # menu, choice and option 1 (add) as on the previous slide
-
-    elif choice == "2":
-        name = input("Name to look up: ").lower()
-        found = False
-        for contact in contacts:
-            if contact["name"].lower() == name:
-                print(f"\nName: {contact['name']}")
-                print(f"Phone: {contact['phone']}")
-                print(f"Email: {contact['email']}")
-                found = True
-        if not found:
-            print("Contact not found.")
-
-    elif choice == "3":
-        if len(contacts) == 0:
-            print("No contacts yet.")
-        else:
-            print("Name     |  Phone       | Email")
-            for item in contacts:
-                print(f"{item['name']:<8} | {item['phone']:<12} | {item['email']}")
-
+        # list contact
     elif choice == "4":
-        print("Goodbye!")
+        print("Bye bye")
+        break
+```
+
+```python {7-16}
+while True:
+    # menu and choice as on the previous slide
+
+    if choice == "1":
+        # add a contact (done)
+    elif choice == "2":
+        name = input("Name to look up: ").lower()
+        found = False
+        for contact in contacts:
+            if contact["name"].lower() == name:
+                print(f"\nName: {contact['name']}")
+                print(f"Phone: {contact['phone']}")
+                print(f"Email: {contact['email']}")
+                found = True
+        if not found:
+            print("Contact not found.")
+    elif choice == "3":
+        # list contact
+    elif choice == "4":
+        print("Bye bye")
+        break
+```
+
+```python {18-23}
+while True:
+    # menu and choice as on the previous slide
+
+    if choice == "1":
+        # add a contact (done)
+    elif choice == "2":
+        name = input("Name to look up: ").lower()
+        found = False
+        for contact in contacts:
+            if contact["name"].lower() == name:
+                print(f"\nName: {contact['name']}")
+                print(f"Phone: {contact['phone']}")
+                print(f"Email: {contact['email']}")
+                found = True
+        if not found:
+            print("Contact not found.")
+    elif choice == "3":
+        if len(contacts) == 0:
+            print("No contacts yet.")
+        else:
+            print("Name     | Phone        | Email")
+            for item in contacts:
+                print(f"{item['name']:<8} | {item['phone']:<12} | {item['email']}")
+    elif choice == "4":
+        print("Bye bye")
         break
 ```
 
 ```python {28}
 while True:
-    # menu, choice and option 1 (add) as on the previous slide
+    # menu and choice as on the previous slide
 
+    if choice == "1":
+        # add a contact (done)
     elif choice == "2":
         name = input("Name to look up: ").lower()
         found = False
@@ -257,17 +255,15 @@ while True:
                 found = True
         if not found:
             print("Contact not found.")
-
     elif choice == "3":
         if len(contacts) == 0:
             print("No contacts yet.")
         else:
-            print("Name     |  Phone       | Email")
+            print("Name     | Phone        | Email")
             for item in contacts:
                 print(f"{item['name']:<8} | {item['phone']:<12} | {item['email']}")
-
     elif choice == "4":
-        print("Goodbye!")
+        print("Bye bye")
         break
 
     print()
@@ -275,8 +271,10 @@ while True:
 
 ```python {30}
 while True:
-    # menu, choice and option 1 (add) as on the previous slide
+    # menu and choice as on the previous slide
 
+    if choice == "1":
+        # add a contact (done)
     elif choice == "2":
         name = input("Name to look up: ").lower()
         found = False
@@ -288,17 +286,15 @@ while True:
                 found = True
         if not found:
             print("Contact not found.")
-
     elif choice == "3":
         if len(contacts) == 0:
             print("No contacts yet.")
         else:
-            print("Name     |  Phone       | Email")
+            print("Name     | Phone        | Email")
             for item in contacts:
                 print(f"{item['name']:<8} | {item['phone']:<12} | {item['email']}")
-
     elif choice == "4":
-        print("Goodbye!")
+        print("Bye bye")
         break
 
     print()
@@ -308,8 +304,10 @@ print("Thanks for using the program...")
 
 ```python {*}
 while True:
-    # menu, choice and option 1 (add) as on the previous slide
+    # menu and choice as on the previous slide
 
+    if choice == "1":
+        # add a contact (done)
     elif choice == "2":
         name = input("Name to look up: ").lower()
         found = False
@@ -321,17 +319,15 @@ while True:
                 found = True
         if not found:
             print("Contact not found.")
-
     elif choice == "3":
         if len(contacts) == 0:
             print("No contacts yet.")
         else:
-            print("Name     |  Phone       | Email")
+            print("Name     | Phone        | Email")
             for item in contacts:
                 print(f"{item['name']:<8} | {item['phone']:<12} | {item['email']}")
-
     elif choice == "4":
-        print("Goodbye!")
+        print("Bye bye")
         break
 
     print()
@@ -339,7 +335,6 @@ while True:
 print("Thanks for using the program...")
 ```
 ````
-
 
 ---
 layout: quote

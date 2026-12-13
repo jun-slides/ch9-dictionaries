@@ -7,6 +7,62 @@ zoom: 0.9
 
 Dictionaries can contain other dictionaries — useful when a value itself has multiple pieces of information:
 
+````md magic-move {lines:true}
+```python 
+student = {
+    "name": "Alice",
+    "math": 92,
+    "english": 88,
+    "science": 95
+    "email": "alice@school.com",
+    "phone": "555-1234"
+}
+
+```
+
+
+```python 
+student = {
+    "name": "Alice",
+    "score_math": 92,
+    "score_english": 88,
+    "score_science": 95
+    "contact_email": "alice@school.com",
+    "contact_phone": "555-1234"
+}
+```
+
+
+```python 
+student = {
+    "name": "Alice",
+    "grades": {
+        "math": 92,
+        "english": 88,
+        "science": 95
+    },
+    "contact_email": "alice@school.com",
+    "contact_phone": "555-1234"
+}
+```
+
+```python 
+student = {
+    "name": "Alice",
+    "grades": {
+        "math": 92,
+        "english": 88,
+        "science": 95
+    },
+    "contact": {
+        "email": "alice@school.com",
+        "phone": "555-1234"
+    }
+}
+
+```
+
+
 ```python {*|3-7|8-11|14|15|16}
 student = {
     "name": "Alice",
@@ -25,6 +81,7 @@ print(student["name"])               # Alice
 print(student["grades"]["math"])     # 92
 print(student["contact"]["email"])   # alice@school.com
 ```
+````
 
 
 ---
@@ -34,42 +91,59 @@ layout: quote
 # How a nested lookup resolves
 
 ````md magic-move {lines:true}
-```python {*|3}
-student = {"name": "Alice", "grades": {"math": 92, "english": 88}}
+```python {*|9}
+student = {
+    "name": "Alice",
+    "grades": {
+        "math": 92, 
+        "english": 88
+    }
+}
 
 print(student["grades"]["math"])
 ```
 
-```python {3}
-student = {"name": "Alice", "grades": {"math": 92, "english": 88}}
+```python {9}
+student = {
+    "name": "Alice",
+    "grades": {
+        "math": 92, 
+        "english": 88
+    }
+}
 
 print({"math": 92, "english": 88}["math"])
 ```
 
-```python {3}
-student = {"name": "Alice", "grades": {"math": 92, "english": 88}}
+```python {9}
+student = {
+    "name": "Alice",
+    "grades": {
+        "math": 92, 
+        "english": 88
+    }
+}
 
 print(92)
 ```
 
 ```python {*}
-student = {"name": "Alice", "grades": {"math": 92, "english": 88}}
+student = {
+    "name": "Alice",
+    "grades": {
+        "math": 92, 
+        "english": 88
+    }
+}
 
 print(student["grades"]["math"])
 ```
 
 ````
 
-
----
-layout: quote
----
-
-# Quick question
-
 <v-click>
 
-[QUESTION] How would you access Alice's science grade?
+[QUESTION] How would you access Alice's math grade?
 
 </v-click>
 
@@ -87,18 +161,6 @@ student["grades"]["history"] = 85
 print(student["grades"])
 ```
 
-
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[TRY IT] Add your own subject and grade to the student dictionary.
-
-</v-click>
 
 
 ---
@@ -141,11 +203,8 @@ print(contacts[1]["city"])   # Boston
 ```
 
 
----
-layout: quote
----
 
-# How contacts[1]["city"] resolves
+How `contacts[1]["city"]` resolves
 
 ````md magic-move {lines:true}
 ```python {*|3}
@@ -187,22 +246,3 @@ To loop through all contacts:
 for contact in contacts:
     print(f"{contact['name']} — {contact['city']}")
 ```
-
-
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[TRY IT] Add a third contact to the list and loop through all of them.
-
-</v-click>
-
-<v-click>
-
-[QUESTION] How is this different from a nested dictionary? When would you choose one over the other?
-
-</v-click>

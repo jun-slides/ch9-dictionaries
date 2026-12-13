@@ -6,12 +6,24 @@ layout: quote
 
 Creates a dictionary mapping each word in a sentence to its length.
 
+```python
+sentence = "the quick brown fox jumps over the lazy dog"
+```
+
+Output
+
+```python
+{'the': 3, 'quick': 5, 'brown': 5, 'fox': 3, 'jumps': 5, 'over': 4, 'lazy': 4, 'dog': 3}
+```
 
 ---
 layout: quote
 ---
 
-# Word Lengths
+# Exercise: Word Lengths
+
+
+Starting code
 
 ```python
 sentence = "the quick brown fox jumps over the lazy dog"
@@ -37,11 +49,6 @@ print(word_lengths)
 </v-click>
 
 
----
-layout: quote
----
-
-# Your turn
 
 <v-click>
 

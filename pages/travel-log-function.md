@@ -6,39 +6,26 @@ layout: quote
 
 Write a function to add new entries to a travel log, then call it to insert a new country.
 
-
----
-layout: quote
----
-
-# Instructions
-
-<v-clicks>
-
-1. Look at the `travel_log` below — it's a list of 2 dictionaries, each with `"country"`, `"visits"`, and `"cities"` keys
-2. Write a function called `add_new_country` that takes 3 arguments and appends a new dictionary to `travel_log`
-3. Call your function to add Brazil: 3 visits, cities São Paulo and Rio de Janeiro
-4. Print the result to verify it worked (expected output on the next slide)
-
-</v-clicks>
-
-
----
-layout: quote
----
-
-# Expected output
-
-```txt
-I've been to Brazil 3 times.
-My favourite city was São Paulo.
+```python
+travel_log = [
+  {"country": "France", "visits": 12, "cities": ["Paris", "Lille", "Dijon"]},
+  {"country": "Germany", "visits": 5, "cities": ["Berlin", "Hamburg", "Stuttgart"]},
+]
 ```
 
 <v-click>
 
-Do not add Brazil directly to the list — use your function to do it.
+Instructions
 
 </v-click>
+
+<v-clicks>
+
+1. Write a function called `add_new_country` that takes 3 arguments and appends a new dictionary to `travel_log`
+2. Call your function to add Brazil: 3 visits, cities São Paulo and Rio de Janeiro
+3. Print the travel_log to verify it worked
+
+</v-clicks>
 
 
 ---

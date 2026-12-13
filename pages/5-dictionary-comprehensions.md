@@ -6,6 +6,17 @@ layout: quote
 
 Comprehensions also work for dictionaries — just use `{}` and a `key: value` expression:
 
+List comprehension
+
+```python
+# Square each number
+squares = [n * n for n in range(1, 6)]
+# [1, 4, 9, 16, 25]
+```
+
+
+Dictionary comprehension
+
 ```python {*|2|3}
 # Square each number, stored as {number: square}
 squares = {n: n * n for n in range(1, 6)}
@@ -52,7 +63,9 @@ print(squares)
 layout: quote
 ---
 
-# Word length dictionary
+# More examples
+
+Word length dictionary
 
 ```python {*|2|3}
 words = ["cat", "elephant", "python"]
@@ -61,11 +74,7 @@ lengths = {w: len(w) for w in words}
 ```
 
 
----
-layout: quote
----
-
-# Filtering with if
+Filtering with if
 
 You can also filter with `if`:
 
@@ -80,10 +89,14 @@ passing = {name: score for name, score in scores.items() if score >= 60}
 layout: quote
 ---
 
-# Your turn
+# When to use comprehensions
 
-<v-click>
+<v-clicks>
 
-[MODIFY] Change the filter above to only include students who scored above 85.
+- ✅ Simple transformations and filters
+- ✅ When the expression fits on one readable line
+- ❌ Complex logic with multiple conditions → use a regular loop
+- ❌ When readability suffers → clarity beats cleverness
 
-</v-click>
+</v-clicks>
+
