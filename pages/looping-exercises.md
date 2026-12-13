@@ -17,7 +17,7 @@ inventory = {
 
 <v-click>
 
-**Solution**
+**Solution 1**
 
 ```python
 for item, quantity in inventory.items():
@@ -25,6 +25,19 @@ for item, quantity in inventory.items():
 ```
 
 </v-click>
+
+<v-click>
+
+**Solution 2**
+
+```python
+for fruit in inventory:
+    quantity = inventory[fruit]
+    print(f"{fruit}: {quantity} in stock")
+```
+
+</v-click>
+
 
 
 ---

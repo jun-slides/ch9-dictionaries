@@ -39,7 +39,6 @@ movie = {
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Exercise 1: Read and display, Part 2
@@ -101,7 +100,6 @@ profile = {
 
 ---
 layout: quote
-zoom: 0.9
 ---
 
 # Exercise 2: Add, update, and delete, Part 2

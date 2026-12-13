@@ -6,7 +6,7 @@ layout: quote
 
 A dictionary stores **key-value pairs**:
 
-```python {*|2|3|4|5}
+```python {lines:true}
 person = {
     "name": "Alice",
     "age": 28,
@@ -17,12 +17,11 @@ person = {
 print(person)
 ```
 
+<v-click>
 
----
-layout: quote
----
+Key points
 
-# Key points
+</v-click>
 
 <v-clicks>
 
@@ -38,7 +37,7 @@ layout: quote
 layout: quote
 ---
 
-# Empty and mixed dictionaries
+# More dictionary examples
 
 ```python {*|2|4-10}
 # Empty dictionary
@@ -54,14 +53,3 @@ movie = {
 ```
 
 
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[TRY IT] Create a dictionary about yourself with at least 4 keys.
-
-</v-click>

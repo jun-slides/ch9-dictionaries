@@ -21,23 +21,15 @@ layout: quote
 
 # Instructions
 
-<v-clicks>
 
-- Given a string, loop through each character and classify it as a letter, digit, space or other
-- Count each category and print the totals
-
-</v-clicks>
+Given a string, loop through each character and classify it as a letter, digit, space or other
+Count each category and print the totals
 
 
----
-layout: quote
----
 
-# Example
 
 **Example input:** `"Hello, World! 123"`
 
-<v-click>
 
 **Expected output:**
 
@@ -48,7 +40,6 @@ Spaces: 2
 Other: 2
 ```
 
-</v-click>
 
 
 ---
@@ -76,49 +67,13 @@ count = {
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Solution without dictionaries
 
-````md magic-move {lines:true}
+
 ```python {*}
-text = input("Please type something.")
-print()
-```
-
-```python {4-7}
-text = input("Please type something.")
-print()
-
-letters = 0
-digits = 0
-spaces = 0
-other = 0
-```
-
-```python {9-17}
-text = input("Please type something.")
-print()
-
-letters = 0
-digits = 0
-spaces = 0
-other = 0
-
-for char in text:
-    if char.isalpha():
-        letters += 1
-    elif char.isdigit():
-        digits += 1
-    elif char.isspace():
-        spaces += 1
-    else:
-        other += 1
-```
-
-```python {19-22}
-text = input("Please type something.")
+text = input("Please type something: ")
 print()
 
 letters = 0
@@ -141,48 +96,21 @@ print(f"Digits: {digits}")
 print(f"Spaces: {spaces}")
 print(f"Other: {other}")
 ```
-
-```python {*}
-text = input("Please type something.")
-print()
-
-letters = 0
-digits = 0
-spaces = 0
-other = 0
-
-for char in text:
-    if char.isalpha():
-        letters += 1
-    elif char.isdigit():
-        digits += 1
-    elif char.isspace():
-        spaces += 1
-    else:
-        other += 1
-
-print(f"Letters: {letters}")
-print(f"Digits: {digits}")
-print(f"Spaces: {spaces}")
-print(f"Other: {other}")
-```
-````
 
 
 ---
 layout: quote
-zoom: 0.8
 ---
 
 # Solving using dictionaries
 
 ````md magic-move {lines:true}
 ```python {*}
-msg = 'Hello World, python 3.14!'
+msg = input("Please type something: ")
 ```
 
 ```python {3-8}
-msg = 'Hello World, python 3.14!'
+msg = input("Please type something: ")
 
 count = {
     'letters': 0,
@@ -193,7 +121,7 @@ count = {
 ```
 
 ```python {10-18}
-msg = 'Hello World, python 3.14!'
+msg = input("Please type something: ")
 
 count = {
     'letters': 0,
@@ -214,7 +142,7 @@ for char in msg:
 ```
 
 ```python {20-21}
-msg = 'Hello World, python 3.14!'
+msg = input("Please type something: ")
 
 count = {
     'letters': 0,
@@ -262,109 +190,3 @@ for key in count:
 ```
 ````
 
-
----
-layout: quote
----
-
-# How count['letters'] += 1 works
-
-````md magic-move {lines:true}
-```python {*|4}
-count = {'letters': 0, 'digits': 0}
-char = 'H'
-
-if char.isalpha():
-    count['letters'] += 1
-elif char.isdigit():
-    count['digits'] += 1
-
-print(count)
-```
-
-```python {4}
-count = {'letters': 0, 'digits': 0}
-char = 'H'
-
-if 'H'.isalpha():
-    count['letters'] += 1
-elif char.isdigit():
-    count['digits'] += 1
-
-print(count)
-```
-
-```python {4|5}
-count = {'letters': 0, 'digits': 0}
-char = 'H'
-
-if True:
-    count['letters'] += 1
-elif char.isdigit():
-    count['digits'] += 1
-
-print(count)
-```
-
-```python {5}
-count = {'letters': 0, 'digits': 0}
-char = 'H'
-
-if True:
-    count['letters'] = 0 + 1
-elif char.isdigit():
-    count['digits'] += 1
-
-print(count)
-```
-
-```python {5|9}
-count = {'letters': 0, 'digits': 0}
-char = 'H'
-
-if True:
-    count['letters'] = 1
-elif char.isdigit():
-    count['digits'] += 1
-
-print(count)
-```
-
-```python {9}
-count = {'letters': 0, 'digits': 0}
-char = 'H'
-
-if True:
-    count['letters'] = 1
-elif char.isdigit():
-    count['digits'] += 1
-
-print(count)   # {'letters': 1, 'digits': 0}
-```
-
-```python {*}
-count = {'letters': 0, 'digits': 0}
-char = 'H'
-
-if char.isalpha():
-    count['letters'] += 1
-elif char.isdigit():
-    count['digits'] += 1
-
-print(count)
-```
-
-````
-
-
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[TRY IT] Try it with `"Python 3.11 is awesome!"` and verify the counts.
-
-</v-click>

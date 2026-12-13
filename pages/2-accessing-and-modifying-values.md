@@ -15,38 +15,6 @@ print(f"{person['name']} is {person['age']} years old.")
 ```
 
 
----
-layout: quote
----
-
-# How the f-string reads values
-
-````md magic-move {lines:true}
-```python {*|3}
-person = {"name": "Alice", "age": 28}
-
-print(f"{person['name']} is {person['age']} years old.")
-```
-
-```python {3}
-person = {"name": "Alice", "age": 28}
-
-print(f"Alice is {person['age']} years old.")
-```
-
-```python {3}
-person = {"name": "Alice", "age": 28}
-
-print(f"Alice is 28 years old.")
-```
-
-```python {*}
-person = {"name": "Alice", "age": 28}
-
-print(f"{person['name']} is {person['age']} years old.")
-```
-
-````
 
 
 ---
@@ -140,39 +108,7 @@ print(person.get("name", "Unknown")) # Alice — key exists, returns the value
 ```
 
 
----
-layout: quote
----
 
-# How .get() works
-
-````md magic-move {lines:true}
-```python {*|3}
-person = {"name": "Alice", "age": 28}
-
-print(person.get("email", "N/A"))
-```
-
-```python {3}
-person = {"name": "Alice", "age": 28}
-
-print("N/A")
-```
-
-```python {*}
-person = {"name": "Alice", "age": 28}
-
-print(person.get("email", "N/A"))
-```
-
-````
-
-
----
-layout: quote
----
-
-# Your turn
 
 <v-click>
 

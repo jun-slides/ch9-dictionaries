@@ -2,13 +2,20 @@
 layout: quote
 ---
 
-# Loop through keys with .keys()
+# Looping through dictionaries
+Like looping through lists you can also loop through dictionaries
+
+---
+layout: quote
+---
+
+# Loop through a dictionary
 
 ```python {*|3|4}
 person = {"name": "Alice", "age": 28, "city": "London"}
 
-for key in person.keys():
-    print(key)
+for i in person():
+    print(i)
 ```
 
 
@@ -16,15 +23,27 @@ for key in person.keys():
 layout: quote
 ---
 
-# Loop through values with .values()
+# Using .keys() and .values()
 
-Using the same `person` dictionary:
+Loop through keys with .keys()
 
-```python {*|1|2}
+```python 
+person = {"name": "Alice", "age": 28, "city": "London"}
+
+for key in person.keys():
+    print(key)
+```
+
+<v-click>
+
+Loop through values with .values()
+
+```python 
 for value in person.values():
     print(value)
 ```
 
+</v-click>
 
 ---
 layout: quote
@@ -34,7 +53,7 @@ layout: quote
 
 Using the same `person` dictionary:
 
-```python {*|1|2}
+```python
 for key, value in person.items():
     print(f"{key}: {value}")
 ```
@@ -85,17 +104,6 @@ for key, value in person.items():
 ````
 
 
----
-layout: quote
----
-
-# Your turn
-
-<v-click>
-
-[TRY IT] Create a dictionary and loop through it all three ways.
-
-</v-click>
 
 
 ---
@@ -106,7 +114,7 @@ layout: quote
 
 Looping through a dictionary without any method already gives you the keys — so you can access the values yourself inside the loop. This means `.keys()` is rarely needed in real code.
 
-```python {*|1|2|3}
+```python
 for key in person:
     value = person[key]
     print(f"{key}: {value}")
@@ -118,11 +126,7 @@ This produces the same output as `.items()`. The takeaway: **you only really nee
 
 </v-click>
 
-<v-click>
 
-[QUESTION] When might you only want the values, without caring about the keys?
-
-</v-click>
 
 
 ---
